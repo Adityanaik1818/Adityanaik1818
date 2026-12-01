@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,35:0F2A43,70:3B2A7A,100:7C3AED&height=260&section=header&text=Aditya%20Naik&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20AI%20%26%20ML%20Builder%20%7C%20MCA%20at%20DYPIU&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Aditya Naik — Java Backend Developer and AI/ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,35:0F2A43,70:3B2A7A,100:7C3AED&height=260&section=header&text=Aditya%20Naik&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20AI-ML%20Builder%20%7C%20MCA%20at%20DYPIU&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Aditya Naik — Java Backend Developer and AI/ML Engineer" />
 
 <!-- DYNAMIC TYPING HEADER -->
 <a href="https://github.com/Adityanaik1818">
@@ -21,9 +21,8 @@
   <a href="#arsenal"><img src="https://img.shields.io/badge/02_ARSENAL-0B1220?style=for-the-badge&labelColor=0B1220&color=60A5FA" alt="Arsenal" /></a>
   <a href="#experience"><img src="https://img.shields.io/badge/03_EXPERIENCE-0B1220?style=for-the-badge&labelColor=0B1220&color=818CF8" alt="Experience" /></a>
   <a href="#projects"><img src="https://img.shields.io/badge/04_PROJECTS-0B1220?style=for-the-badge&labelColor=0B1220&color=A78BFA" alt="Projects" /></a>
-  <a href="#architecture"><img src="https://img.shields.io/badge/05_ARCHITECTURE-0B1220?style=for-the-badge&labelColor=0B1220&color=C084FC" alt="Architecture" /></a>
-  <a href="#telemetry"><img src="https://img.shields.io/badge/06_TELEMETRY-0B1220?style=for-the-badge&labelColor=0B1220&color=D8B4FE" alt="Telemetry" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/07_CONNECT-0B1220?style=for-the-badge&labelColor=0B1220&color=E879F9" alt="Connect" /></a>
+  <a href="#telemetry"><img src="https://img.shields.io/badge/05_TELEMETRY-0B1220?style=for-the-badge&labelColor=0B1220&color=C084FC" alt="Telemetry" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-0B1220?style=for-the-badge&labelColor=0B1220&color=E879F9" alt="Connect" /></a>
 </p>
 
 <!-- PRIMARY CONNECT & METRICS BAR -->
@@ -54,7 +53,7 @@
 <!--  01 · ABOUT ME                                               -->
 <!-- ============================================================ -->
 
-<a name="about"></a>
+<div id="about"></div>
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=01%20%C2%B7%20ABOUT%20ME&fontSize=26&fontColor=38BDF8&fontAlignY=52" width="100%" alt="01 About Me" />
 
 <table width="100%">
@@ -85,15 +84,11 @@ public class AdityaNaik {
 
 </td>
 <td width="47%" align="center" valign="middle">
-
-<a href="https://leetcode.com/u/yaEuG6rCPF/">
-  <img src="https://leetcard.jacoblin.cool/yaEuG6rCPF?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="Aditya's LeetCode Stats" />
-</a>
-
-<br/>
-
-<sub><b>Core Focus:</b> End-to-end backend engineering — from relational modeling and API design to production AI integration.</sub>
-
+  <a href="https://leetcode.com/u/yaEuG6rCPF/">
+    <img src="https://leetcard.jacoblin.cool/yaEuG6rCPF?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="Aditya's LeetCode Stats" />
+  </a>
+  <br/><br/>
+  <sub><b>Core Focus:</b> End-to-end backend engineering — from relational modeling and API design to production AI integration.</sub>
 </td>
 </tr>
 </table>
@@ -123,84 +118,63 @@ public class AdityaNaik {
 <!--  02 · TECHNICAL ARSENAL                                      -->
 <!-- ============================================================ -->
 
-<a name="arsenal"></a>
+<div id="arsenal"></div>
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=02%20%C2%B7%20TECHNICAL%20ARSENAL&fontSize=26&fontColor=60A5FA&fontAlignY=52" width="100%" alt="02 Technical Arsenal" />
 
 <table width="100%" align="center">
 <tr>
 <td width="50%" valign="top">
-
-### 💻 Languages & Backend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,python,fastapi,flask,cpp,js&theme=dark" alt="Languages and Backend" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/REST_APIs-0F2A43?style=for-the-badge&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/MVC_Architecture-0F2A43?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JSP_%2F_Servlets-0F2A43?style=for-the-badge"/>
-</p>
-
-<sub>Java Backend · Spring Boot · FastAPI · OOP · Data Structures & Algorithms</sub>
-
+  <h3>💻 Languages &amp; Backend</h3>
+  <p align="left">
+    <img src="https://skillicons.dev/icons?i=java,spring,maven,python,fastapi,flask,cpp,js&theme=dark" alt="Languages and Backend" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/REST_APIs-0F2A43?style=for-the-badge&logoColor=38BDF8"/>
+    <img src="https://img.shields.io/badge/MVC_Architecture-0F2A43?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/JSP_%2F_Servlets-0F2A43?style=for-the-badge"/>
+  </p>
+  <sub>Java Backend · Spring Boot · FastAPI · OOP · Data Structures &amp; Algorithms</sub>
 </td>
 <td width="50%" valign="top">
-
-### 🧠 AI, Machine Learning & Data
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,opencv&theme=dark" alt="AI and ML" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/YOLOv8-0B1220?style=for-the-badge&logo=ultralytics&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/Pandas-0B1220?style=for-the-badge&logo=pandas&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=38BDF8"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/NLP_%2F_TF--IDF-3B2A7A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computer_Vision-3B2A7A?style=for-the-badge"/>
-</p>
-
-<sub>Supervised/Unsupervised ML · CNNs · Object Tracking · Time Series Forecasting</sub>
-
+  <h3>🧠 AI, Machine Learning &amp; Data</h3>
+  <p align="left">
+    <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,opencv&theme=dark" alt="AI and ML" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/YOLOv8-0B1220?style=for-the-badge&logo=ultralytics&logoColor=38BDF8"/>
+    <img src="https://img.shields.io/badge/Pandas-0B1220?style=for-the-badge&logo=pandas&logoColor=A78BFA"/>
+    <img src="https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=38BDF8"/>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/NLP_%2F_TF--IDF-3B2A7A?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Computer_Vision-3B2A7A?style=for-the-badge"/>
+  </p>
+  <sub>Supervised/Unsupervised ML · CNNs · Object Tracking · Time Series Forecasting</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🗄️ Databases & System Design
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Oracle_DB-0B1220?style=for-the-badge&logo=oracle&logoColor=F80000"/>
-  <img src="https://img.shields.io/badge/ERD_%26_DFD-0F2A43?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL_Tuning-0F2A43?style=for-the-badge"/>
-</p>
-
-<sub>Relational Modeling · Normalization · Joins & Subqueries · Transaction Integrity</sub>
-
+  <h3>🗄️ Databases &amp; System Design</h3>
+  <p align="left">
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Oracle_DB-0B1220?style=for-the-badge&logo=oracle&logoColor=F80000"/>
+    <img src="https://img.shields.io/badge/ERD_%26_DFD-0F2A43?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/SQL_Tuning-0F2A43?style=for-the-badge"/>
+  </p>
+  <sub>Relational Modeling · Normalization · Joins &amp; Subqueries · Transaction Integrity</sub>
 </td>
 <td width="50%" valign="top">
-
-### ☁️ DevOps, Cloud & Tooling
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,idea&theme=dark" alt="Tools and Cloud" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Apache_Tomcat-0B1220?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75"/>
-  <img src="https://img.shields.io/badge/Chart.js-0B1220?style=for-the-badge&logo=chartdotjs&logoColor=38BDF8"/>
-</p>
-
-<sub>Version Control · API Testing · Containerization · Cloud Fundamentals</sub>
-
+  <h3>☁️ DevOps, Cloud &amp; Tooling</h3>
+  <p align="left">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,idea&theme=dark" alt="Tools and Cloud" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Apache_Tomcat-0B1220?style=for-the-badge&logo=apachetomcat&logoColor=F8DC75"/>
+    <img src="https://img.shields.io/badge/Chart.js-0B1220?style=for-the-badge&logo=chartdotjs&logoColor=38BDF8"/>
+  </p>
+  <sub>Version Control · API Testing · Containerization · Cloud Fundamentals</sub>
 </td>
 </tr>
 </table>
@@ -210,11 +184,11 @@ public class AdityaNaik {
 </p>
 
 <!-- ============================================================ -->
-<!--  03 · EXPERIENCE & CERTIFICATIONS                            -->
+<!--  03 · EXPERIENCE                                             -->
 <!-- ============================================================ -->
 
-<a name="experience"></a>
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=03%20%C2%B7%20EXPERIENCE%20%26%20CREDENTIALS&fontSize=26&fontColor=818CF8&fontAlignY=52" width="100%" alt="03 Experience and Credentials" />
+<div id="experience"></div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=03%20%C2%B7%20EXPERIENCE&fontSize=26&fontColor=818CF8&fontAlignY=52" width="100%" alt="03 Experience" />
 
 ### 🤖 Artificial Intelligence Intern · CodeAlpha
 *Aug 2026 — Sep 2026* · `Python · FastAPI · Computer Vision · NLP · Applied AI`
@@ -226,9 +200,9 @@ public class AdityaNaik {
 - **Developed Smart Student Assistant:** Engineered an interactive NLP chatbot tailored for academic workflows and automated query resolution.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_Fundamentals-0B1220?style=for-the-badge&logo=ibm&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/Deloitte_Forage-Data_Analytics-0B1220?style=for-the-badge&logo=deloitte&logoColor=10B981"/>
-  <img src="https://img.shields.io/badge/CodSoft-AI_Internship-0B1220?style=for-the-badge&logo=python&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/IBM_SkillsBuild-AI_Fundamentals-0F2A43?style=for-the-badge&labelColor=0B1220"/>
+  <img src="https://img.shields.io/badge/Deloitte_Forage-Data_Analytics-0F2A43?style=for-the-badge&labelColor=0B1220"/>
+  <img src="https://img.shields.io/badge/CodSoft-AI_Internship-3B2A7A?style=for-the-badge&labelColor=0B1220&logo=python&logoColor=A78BFA"/>
 </p>
 
 <p align="center">
@@ -239,74 +213,64 @@ public class AdityaNaik {
 <!--  04 · FLAGSHIP & FEATURED PROJECTS                           -->
 <!-- ============================================================ -->
 
-<a name="projects"></a>
+<div id="projects"></div>
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=04%20%C2%B7%20FLAGSHIP%20PROJECTS&fontSize=26&fontColor=A78BFA&fontAlignY=52" width="100%" alt="04 Flagship Projects" />
 
 <!-- TOP 2 FLAGSHIP SYSTEMS -->
 <table width="100%" align="center">
 <tr>
 <td width="50%" valign="top">
-
-<h3 align="center">👁️ VisionTrack AI</h3>
-<p align="center">
-  <strong>Real-Time Object Detection & Tracking Dashboard</strong><br/>
-  <sub>Computer Vision · Multi-Source Inference · Live Web Streaming</sub>
-</p>
-
-<p align="center">
-  <code>INPUT</code> → <code>OPENCV</code> → <code>YOLOv8</code> → <code>TRACKER</code> → <code>FLASK UI</code>
-</p>
-
-<hr/>
-
-- **Multi-Input Engine:** Supports live webcam feeds, uploaded video files, and real-time stream processing.
-- **Detection Pipeline:** Integrates **YOLOv8** with **OpenCV** for low-latency bounding boxes and persistent object tracking.
-- **Web Interface:** Served via a clean **Flask** dashboard with live frame rendering.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLOv8-0EA5E9?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Adityanaik1818/CodeAlpha_ObjectDetectionTracking">
-    <img src="https://img.shields.io/badge/EXPLORE_VISIONTRACK_AI-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore VisionTrack AI"/>
-  </a>
-</p>
-
+  <h3 align="center">👁️ VisionTrack AI</h3>
+  <p align="center">
+    <strong>Real-Time Object Detection &amp; Tracking Dashboard</strong><br/>
+    <sub>Computer Vision · Multi-Source Inference · Live Web Streaming</sub>
+  </p>
+  <p align="center">
+    <code>INPUT</code> → <code>OPENCV</code> → <code>YOLOv8</code> → <code>TRACKER</code> → <code>FLASK UI</code>
+  </p>
+  <hr/>
+  <ul>
+    <li><b>Multi-Input Engine:</b> Supports live webcam feeds, uploaded video files, and real-time stream processing.</li>
+    <li><b>Detection Pipeline:</b> Integrates <b>YOLOv8</b> with <b>OpenCV</b> for low-latency bounding boxes and persistent object tracking.</li>
+    <li><b>Web Interface:</b> Served via a clean <b>Flask</b> dashboard with live frame rendering.</li>
+  </ul>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white"/>
+    <img src="https://img.shields.io/badge/YOLOv8-0EA5E9?style=flat-square"/>
+    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+  </p>
+  <p align="center">
+    <a href="https://github.com/Adityanaik1818/CodeAlpha_ObjectDetectionTracking">
+      <img src="https://img.shields.io/badge/EXPLORE_VISIONTRACK_AI-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore VisionTrack AI"/>
+    </a>
+  </p>
 </td>
 <td width="50%" valign="top">
-
-<h3 align="center">📦 Cargo Optimization Engine</h3>
-<p align="center">
-  <strong>Multi-Threaded 0/1 Knapsack Benchmarking Platform</strong><br/>
-  <sub>Algorithmic Analysis · HTML5 Web Workers · Live Telemetry</sub>
-</p>
-
-<p align="center">
-  <code>CSV</code> → <code>WEB WORKER</code> → <code>DP / GREEDY</code> → <code>TELEMETRY</code> → <code>CHART.JS</code>
-</p>
-
-<hr/>
-
-- **Zero UI Blocking:** Offloads heavy `O(2ⁿ)` Divide & Conquer and DP computations to background **Web Workers**.
-- **Algorithm Matrix:** Benchmarks 1D/2D Dynamic Programming, Greedy, Fractional Greedy, and Recursive approaches side by side.
-- **Production UX:** Drag-and-drop custom CSV ingestion, microsecond `performance.now()` metrics, and offline PWA support.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Web_Workers-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MULTI--THREADED-0B1220?style=for-the-badge&logoColor=A78BFA"/>
-  <img src="https://img.shields.io/badge/PWA_READY-0B1220?style=for-the-badge&logoColor=38BDF8"/>
-</p>
-
+  <h3 align="center">📦 Cargo Optimization Engine</h3>
+  <p align="center">
+    <strong>Multi-Threaded 0/1 Knapsack Benchmarking Platform</strong><br/>
+    <sub>Algorithmic Analysis · HTML5 Web Workers · Live Telemetry</sub>
+  </p>
+  <p align="center">
+    <code>CSV</code> → <code>WEB WORKER</code> → <code>DP / GREEDY</code> → <code>TELEMETRY</code> → <code>CHART.JS</code>
+  </p>
+  <hr/>
+  <ul>
+    <li><b>Zero UI Blocking:</b> Offloads heavy <code>O(2ⁿ)</code> Divide &amp; Conquer and DP computations to background <b>Web Workers</b>.</li>
+    <li><b>Algorithm Matrix:</b> Benchmarks 1D/2D Dynamic Programming, Greedy, Fractional Greedy, and Recursive approaches side by side.</li>
+    <li><b>Production UX:</b> Drag-and-drop custom CSV ingestion, microsecond <code>performance.now()</code> metrics, and offline PWA support.</li>
+  </ul>
+  <p align="center">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    <img src="https://img.shields.io/badge/Web_Workers-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  </p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/MULTI--THREADED-0B1220?style=for-the-badge&logoColor=A78BFA"/>
+    <img src="https://img.shields.io/badge/PWA_READY-0B1220?style=for-the-badge&logoColor=38BDF8"/>
+  </p>
 </td>
 </tr>
 </table>
@@ -360,13 +324,12 @@ public class AdityaNaik {
   <img src="https://raw.githubusercontent.com/MRBG18/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Cyber divider" />
 </p>
 
-
 <!-- ============================================================ -->
 <!--  05 · LIVE GITHUB TELEMETRY                                  -->
 <!-- ============================================================ -->
 
-<a name="telemetry"></a>
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=06%20%C2%B7%20LIVE%20TELEMETRY&fontSize=26&fontColor=D8B4FE&fontAlignY=52" width="100%" alt="06 Live Telemetry" />
+<div id="telemetry"></div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=05%20%C2%B7%20LIVE%20TELEMETRY&fontSize=26&fontColor=C084FC&fontAlignY=52" width="100%" alt="05 Live Telemetry" />
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.shion.dev/api?username=Adityanaik1818&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&bg_color=0B1220&title_color=38BDF8&icon_color=A78BFA" alt="GitHub Stats" />
@@ -387,8 +350,8 @@ public class AdityaNaik {
 <!--  06 · PHILOSOPHY & CONNECT                                   -->
 <!-- ============================================================ -->
 
-<a name="connect"></a>
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=07%20%C2%B7%20LET%27S%20CONNECT&fontSize=26&fontColor=E879F9&fontAlignY=52" width="100%" alt="07 Let's Connect" />
+<div id="connect"></div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=06%20%C2%B7%20CONNECT&fontSize=26&fontColor=E879F9&fontAlignY=52" width="100%" alt="06 Connect" />
 
 <div align="center">
 
