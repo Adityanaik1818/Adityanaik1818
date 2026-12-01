@@ -6,7 +6,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1220,35:0F2A43,70:3B2A7A,100:7C3AED&height=280&section=header&text=Aditya%20Naik&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%E2%9C%A6%20AI%2FML%20%26%20Systems%20Builder%20%E2%9C%A6%20MCA%20%40%20DYPIU&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Aditya Naik — Java Backend Developer and AI/ML Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,35:0F2A43,70:3B2A7A,100:7C3AED&height=260&section=header&text=Aditya%20Naik&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20AI%20%26%20ML%20Builder%20%7C%20MCA%20at%20DYPIU&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="Aditya Naik — Java Backend Developer and AI/ML Engineer" />
 
 <!-- DYNAMIC TYPING HEADER -->
 <a href="https://github.com/Adityanaik1818">
@@ -87,7 +87,7 @@ public class AdityaNaik {
 <td width="47%" align="center" valign="middle">
 
 <a href="https://leetcode.com/u/yaEuG6rCPF/">
-  <img src="https://leetcard.jacoblin.cool/yaEuG6rCPF?theme=tokyonight&font=Fira%20Code&ext=heatmap" width="100%" alt="Aditya's LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/yaEuG6rCPF?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="Aditya's LeetCode Stats" />
 </a>
 
 <br/>
@@ -360,126 +360,9 @@ public class AdityaNaik {
   <img src="https://raw.githubusercontent.com/MRBG18/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg" width="100%" alt="Cyber divider" />
 </p>
 
-<!-- ============================================================ -->
-<!--  05 · SYSTEM ARCHITECTURE & BLUEPRINTS                       -->
-<!-- ============================================================ -->
-
-<a name="architecture"></a>
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1220,100:3B2A7A&height=70&section=header&text=05%20%C2%B7%20SYSTEM%20ARCHITECTURE&fontSize=26&fontColor=C084FC&fontAlignY=52" width="100%" alt="05 System Architecture" />
-
-*Interactive blueprints showing how I design backend layers, ML pipelines, and relational schemas.*
-
-<details open>
-<summary><b>🧭 Standard Backend Request Flow</b></summary>
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart LR
-    A([Client]) -->|HTTP / JSON| B[Controller Layer]
-    B --> C[Service Layer<br/>Business Logic]
-    C --> D[Repository / DAO]
-    D --> E[(Relational DB)]
-    E -.->|Data| D
-    D -.-> C
-    C -.-> B
-    B -.->|Response| A
-    style A fill:#0B1220,stroke:#38BDF8,color:#E2E8F0
-    style B fill:#0F2A43,stroke:#38BDF8,color:#E2E8F0
-    style C fill:#0F2A43,stroke:#818CF8,color:#E2E8F0
-    style D fill:#3B2A7A,stroke:#A78BFA,color:#E2E8F0
-    style E fill:#3B2A7A,stroke:#C084FC,color:#E2E8F0
-```
-
-</details>
-
-<details>
-<summary><b>👁️ VisionTrack AI — Real-Time Detection Pipeline</b></summary>
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-flowchart LR
-    A([Video / Webcam]) --> B[OpenCV Frame Capture]
-    B --> C[YOLOv8 Inference]
-    C --> D[Object Tracking]
-    D --> E[Flask Dashboard]
-    E --> F([Live Stream])
-    style A fill:#0B1220,stroke:#38BDF8,color:#E2E8F0
-    style B fill:#0F2A43,stroke:#38BDF8,color:#E2E8F0
-    style C fill:#0F2A43,stroke:#818CF8,color:#E2E8F0
-    style D fill:#3B2A7A,stroke:#A78BFA,color:#E2E8F0
-    style E fill:#3B2A7A,stroke:#C084FC,color:#E2E8F0
-    style F fill:#0B1220,stroke:#C084FC,color:#E2E8F0
-```
-
-</details>
-
-<details>
-<summary><b>🤖 NexusBank AI — NLP Query Sequence</b></summary>
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-sequenceDiagram
-    autonumber
-    actor U as User
-    participant API as FastAPI
-    participant V as TF-IDF Vectorizer
-    participant S as Cosine Similarity
-    U->>API: Finance Query
-    API->>V: Vectorize Input
-    V->>S: Rank Knowledge Base
-    S-->>API: Top Match + Score
-    API-->>U: Accurate Response
-```
-
-</details>
-
-<details>
-<summary><b>🏥 Hospital Management System — Core Entity Model</b></summary>
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-erDiagram
-    PATIENT ||--o{ APPOINTMENT : books
-    DOCTOR  ||--o{ APPOINTMENT : attends
-    DOCTOR  ||--o{ SCHEDULE : maintains
-    ADMIN   ||--o{ DOCTOR : manages
-    PATIENT {
-        int id PK
-        string name
-    }
-    DOCTOR {
-        int id PK
-        string specialty
-    }
-    APPOINTMENT {
-        int id PK
-        datetime slot
-    }
-    SCHEDULE {
-        int id PK
-        date day
-    }
-```
-
-</details>
-
-<br/>
-
-```mermaid
-%%{init: {'theme':'dark'}}%%
-timeline
-    title Engineering Roadmap
-    Now : Spring Boot REST APIs : Relational DB Design : Daily LeetCode DSA
-    Next : Docker Containers : AWS Deployment : Scalable Microservices
-    Exploring : Applied ML & NLP : Data Engineering : AI Systems
-```
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MRBG18/readme-ux-kit/master/assets/dividers/animated/unique_effects/divider_cyber_cycle_mirrored.svg" width="100%" alt="Mirrored cyber divider" />
-</p>
 
 <!-- ============================================================ -->
-<!--  06 · LIVE GITHUB TELEMETRY                                  -->
+<!--  05 · LIVE GITHUB TELEMETRY                                  -->
 <!-- ============================================================ -->
 
 <a name="telemetry"></a>
@@ -501,7 +384,7 @@ timeline
 </p>
 
 <!-- ============================================================ -->
-<!--  07 · PHILOSOPHY & CONNECT                                   -->
+<!--  06 · PHILOSOPHY & CONNECT                                   -->
 <!-- ============================================================ -->
 
 <a name="connect"></a>
